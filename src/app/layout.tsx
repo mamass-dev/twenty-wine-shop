@@ -17,6 +17,15 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "Twenty Wine | Run, Wine & Music",
   description: "Merch et accessoires pour le running club Twenty Wine. Based in Dijon.",
+  icons: {
+    icon: "/logos/tw-noir.svg",
+    apple: "/logos/tw-noir.png",
+  },
+  openGraph: {
+    title: "Twenty Wine | Run, Wine & Music",
+    description: "Merch et accessoires pour le running club Twenty Wine. Based in Dijon.",
+    images: [{ url: "/logos/twenty-wine-noir.png", width: 1200, height: 630 }],
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

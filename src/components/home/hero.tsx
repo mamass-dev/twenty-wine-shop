@@ -20,10 +20,8 @@ export function Hero() {
 
       {/* Centered content */}
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-        <p className="label text-white/60 mb-4">Run, Wine & Music</p>
-        <h1 className="heading-xl text-[clamp(2.5rem,7vw,4.5rem)]">
-          Twenty Wine
-        </h1>
+        <img src="/logos/rwm-helvetica-blanc.png" alt="Run, Wine & Music" className="h-4 sm:h-5 w-auto mb-6 opacity-60" />
+        <img src="/logos/twenty-wine-blanc.svg" alt="Twenty Wine" className="h-16 sm:h-24 w-auto" />
         <p className="font-serif text-[17px] font-light text-white/70 mt-3 max-w-md leading-relaxed">
           Merch et accessoires pour ceux qui courent le matin et trinquent le soir.
         </p>

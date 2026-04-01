@@ -11,7 +11,7 @@ export default function AboutPage() {
         <Image src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1800&q=80" alt="Twenty Wine" fill className="object-cover" priority />
         <div className="absolute inset-0 bg-black/40" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-          <p className="label text-white/60 mb-3">The Club</p>
+          <img src="/logos/tw-blanc.png" alt="TW" className="h-20 sm:h-28 w-auto mb-6 opacity-80" />
           <h1 className="heading-xl text-[clamp(2.5rem,6vw,4.5rem)] text-white">
             Champion for the<br /><em>Running Class</em>
           </h1>

@@ -7,9 +7,10 @@ export function Footer() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="col-span-2 sm:col-span-1">
-            <p className="label text-white/50 mb-4">Twenty Wine</p>
-            <p className="font-serif text-[14px] text-white/40 leading-relaxed">
-              Run, Wine & Music.<br />Based in Dijon.<br />Every Wed & Sat.
+            <img src="/logos/twenty-wine-blanc.svg" alt="Twenty Wine" className="h-8 w-auto mb-4 opacity-50" />
+            <img src="/logos/rwm-serif-blanc.png" alt="Run, Wine & Music" className="h-3.5 w-auto mb-3 opacity-30" />
+            <p className="text-[13px] text-white/30 leading-relaxed">
+              Based in Dijon.<br />Every Wed & Sat.
             </p>
           </div>
           {/* Shop */}

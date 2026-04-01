@@ -38,9 +38,9 @@ export function Header() {
           {open ? <X size={18} /> : <Menu size={18} />}
         </button>
 
-        {/* Center logo — serif */}
-        <Link href="/" className="absolute left-1/2 -translate-x-1/2 font-serif text-[18px] sm:text-[20px] font-light tracking-[0.02em] text-tw-navy hover:text-tw-wine transition-colors">
-          Twenty Wine
+        {/* Center logo */}
+        <Link href="/" className="absolute left-1/2 -translate-x-1/2 hover:opacity-80 transition-opacity">
+          <img src="/logos/twenty-wine-noir.svg" alt="Twenty Wine" className="h-7 sm:h-8 w-auto" />
         </Link>
 
         {/* Right */}
