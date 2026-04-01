@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Footer() {
   return (
-    <footer className="bg-tw-navy text-white mt-auto">
+    <footer className="bg-tw-dark border-t border-tw-700 text-white mt-auto">
       <div className="tw-container py-14 sm:py-20">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-10">
           {/* Brand */}
@@ -15,32 +15,32 @@ export function Footer() {
           </div>
           {/* Shop */}
           <div>
-            <p className="label text-white/50 mb-4">Shop</p>
+            <p className="label text-tw-wine mb-4">Shop</p>
             <div className="space-y-2.5">
               {["Merch", "Running", "Accessories"].map((l) => (
-                <Link key={l} href="/shop" className="block text-[13px] text-white/40 hover:text-white transition-colors">{l}</Link>
+                <Link key={l} href="/shop" className="block text-[13px] text-white/30 hover:text-white transition-colors">{l}</Link>
               ))}
             </div>
           </div>
           {/* Club */}
           <div>
-            <p className="label text-white/50 mb-4">Club</p>
+            <p className="label text-tw-wine mb-4">Club</p>
             <div className="space-y-2.5">
               {[
                 { href: "/about", label: "About" },
                 { href: "/contact", label: "Contact" },
                 { href: "/legal", label: "Legal" },
               ].map((l) => (
-                <Link key={l.href} href={l.href} className="block text-[13px] text-white/40 hover:text-white transition-colors">{l.label}</Link>
+                <Link key={l.href} href={l.href} className="block text-[13px] text-white/30 hover:text-white transition-colors">{l.label}</Link>
               ))}
             </div>
           </div>
           {/* Social */}
           <div>
-            <p className="label text-white/50 mb-4">Social</p>
+            <p className="label text-tw-wine mb-4">Social</p>
             <div className="space-y-2.5">
-              <a href="https://www.instagram.com/twenty.wine/" target="_blank" rel="noopener noreferrer" className="block text-[13px] text-white/40 hover:text-white transition-colors">Instagram</a>
-              <a href="https://www.strava.com" target="_blank" rel="noopener noreferrer" className="block text-[13px] text-white/40 hover:text-white transition-colors">Strava</a>
+              <a href="https://www.instagram.com/twenty.wine/" target="_blank" rel="noopener noreferrer" className="block text-[13px] text-white/30 hover:text-white transition-colors">Instagram</a>
+              <a href="https://www.strava.com" target="_blank" rel="noopener noreferrer" className="block text-[13px] text-white/30 hover:text-white transition-colors">Strava</a>
             </div>
           </div>
         </div>

@@ -37,31 +37,31 @@ export default function ProductPage() {
   return (
     <div style={{ paddingTop: 100 }}>
       <div className="tw-container pb-20">
-        <Link href="/shop" className="label text-tw-500 hover:text-tw-navy transition-colors inline-flex items-center gap-1.5 mb-10 group">
+        <Link href="/shop" className="label text-tw-400 hover:text-tw-100 transition-colors inline-flex items-center gap-1.5 mb-10 group">
           <ArrowLeft size={12} className="group-hover:-translate-x-0.5 transition-transform" /> Back
         </Link>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
           {/* Image */}
-          <div className="relative aspect-[3/4] bg-tw-50 overflow-hidden">
+          <div className="relative aspect-[3/4] bg-tw-card overflow-hidden">
             <Image src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1000&q=80" alt={product.name} fill className="object-cover" priority />
           </div>
 
           {/* Details */}
           <div className="lg:py-10">
             <p className="label text-tw-wine mb-3">{product.category}</p>
-            <h1 className="heading-md text-[28px] sm:text-[32px] text-tw-navy">{product.name}</h1>
+            <h1 className="heading-md text-[28px] sm:text-[32px] text-tw-100">{product.name}</h1>
 
             <div className="flex items-baseline gap-3 mt-4">
-              <span className="font-serif text-[18px] text-tw-navy">{formatPrice(product.price)}</span>
-              {product.compare_at_price && <span className="font-serif text-[15px] text-tw-300 line-through">{formatPrice(product.compare_at_price)}</span>}
+              <span className="font-serif text-[18px] text-tw-100">{formatPrice(product.price)}</span>
+              {product.compare_at_price && <span className="font-serif text-[15px] text-tw-500 line-through">{formatPrice(product.compare_at_price)}</span>}
             </div>
 
-            <p className="font-serif text-[15px] font-light text-tw-500 leading-relaxed mt-6">{product.description}</p>
+            <p className="font-serif text-[15px] font-light text-tw-400 leading-relaxed mt-6">{product.description}</p>
 
             {/* Sizes */}
             <div className="mt-10">
-              <p className="label text-tw-500 mb-3">Size — {selectedVariant.size}</p>
+              <p className="label text-tw-400 mb-3">Size — {selectedVariant.size}</p>
               <div className="flex gap-2">
                 {sizes.map((size) => {
                   const variant = demoVariants.find((v) => v.size === size);
@@ -70,7 +70,7 @@ export default function ProductPage() {
                   return (
                     <button key={size} onClick={() => variant && setSelectedVariant(variant)} disabled={outOfStock}
                       className={cn("w-12 h-12 text-[13px] font-serif border transition-colors cursor-pointer",
-                        isSelected ? "border-tw-wine bg-tw-wine text-white" : "border-tw-200 text-tw-500 hover:border-tw-400",
+                        isSelected ? "border-tw-wine bg-tw-wine text-white" : "border-tw-700 text-tw-300 hover:border-tw-400",
                         outOfStock && "opacity-20 cursor-not-allowed line-through")}>
                       {size}
                     </button>
@@ -91,9 +91,9 @@ export default function ProductPage() {
             </button>
 
             {/* Info */}
-            <div className="mt-10 pt-8 border-t border-tw-200 space-y-2.5">
+            <div className="mt-10 pt-8 border-t border-tw-700 space-y-2.5">
               {["Livraison France : 4,90\u20AC (offerte dès 60\u20AC)", "Retours gratuits sous 14 jours", "Paiement sécurisé via Stripe"].map((info) => (
-                <p key={info} className="font-serif text-[13px] text-tw-300">{info}</p>
+                <p key={info} className="font-serif text-[13px] text-tw-500">{info}</p>
               ))}
             </div>
           </div>

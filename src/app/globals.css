@@ -1,24 +1,29 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Navy-black (Tracksmith-inspired warm dark) */
-  --color-tw-navy: #0C1A2A;
-  --color-tw-dark: #1A2636;
+  /* Pure dark backgrounds */
+  --color-tw-black: #0A0A0A;
+  --color-tw-dark: #111111;
+  --color-tw-card: #141414;
+  --color-tw-elevated: #1A1A1A;
 
-  /* Neutrals */
-  --color-tw-700: #3D4A55;
-  --color-tw-500: #6C7884;
-  --color-tw-400: #8A949E;
-  --color-tw-300: #B0B8BF;
-  --color-tw-200: #E0E3E6;
-  --color-tw-100: #F0F1F2;
-  --color-tw-50: #F8F8F9;
+  /* Neutrals — dark-mode grays */
+  --color-tw-800: #1E1E1E;
+  --color-tw-700: #2A2A2A;
+  --color-tw-600: #3A3A3A;
+  --color-tw-500: #555555;
+  --color-tw-400: #777777;
+  --color-tw-300: #999999;
+  --color-tw-200: #BBBBBB;
+  --color-tw-100: #E0E0E0;
+  --color-tw-50: #F0F0F0;
   --color-tw-white: #FFFFFF;
 
-  /* Brand accent — wine instead of gold */
+  /* Brand accent — wine/bordeaux */
   --color-tw-wine: #8B2252;
   --color-tw-wine-light: #A8345E;
   --color-tw-wine-faded: rgba(139, 34, 82, 0.4);
+  --color-tw-wine-glow: rgba(139, 34, 82, 0.15);
 
   --color-tw-red: #D4443B;
 
@@ -31,8 +36,8 @@
 ::selection { background: var(--color-tw-wine); color: white; }
 
 body {
-  background: #FFFFFF;
-  color: #0C1A2A;
+  background: #0A0A0A;
+  color: #E0E0E0;
   font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }

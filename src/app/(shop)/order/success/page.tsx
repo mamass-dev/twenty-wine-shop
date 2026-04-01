@@ -19,8 +19,8 @@ function SuccessContent() {
   return (
     <div className="text-center">
       <CheckCircle size={56} className="mx-auto text-tw-wine-light mb-6" />
-      <h1 className="font-display text-4xl sm:text-5xl text-tw-cream tracking-tight mb-4">MERCI !</h1>
-      <p className="text-tw-silver text-base leading-relaxed mb-10 max-w-md mx-auto">
+      <h1 className="heading-lg text-[clamp(2rem,4vw,3rem)] text-tw-100 mb-4">MERCI !</h1>
+      <p className="text-tw-400 text-base leading-relaxed mb-10 max-w-md mx-auto">
         Ta commande a bien été enregistrée. Tu vas recevoir un email de confirmation.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">

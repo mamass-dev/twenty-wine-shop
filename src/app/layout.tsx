@@ -18,8 +18,8 @@ export const metadata: Metadata = {
   title: "Twenty Wine | Run, Wine & Music",
   description: "Merch et accessoires pour le running club Twenty Wine. Based in Dijon.",
   icons: {
-    icon: "/logos/tw-noir.svg",
-    apple: "/logos/tw-noir.png",
+    icon: "/logos/tw-blanc.svg",
+    apple: "/logos/tw-blanc.png",
   },
   openGraph: {
     title: "Twenty Wine | Run, Wine & Music",

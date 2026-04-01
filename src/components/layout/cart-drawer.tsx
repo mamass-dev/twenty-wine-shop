@@ -25,33 +25,33 @@ export function CartDrawer() {
 
   return (
     <>
-      <div className={cn("fixed inset-0 z-50 bg-black/30 transition-opacity duration-300", isOpen ? "opacity-100" : "opacity-0 pointer-events-none")} onClick={closeCart} />
-      <aside className={cn("fixed top-0 right-0 z-50 h-dvh w-full max-w-[400px] bg-white flex flex-col transition-transform duration-300 ease-out shadow-2xl", isOpen ? "translate-x-0" : "translate-x-full")}>
-        <div className="flex items-center justify-between px-6 py-4 border-b border-tw-gray-100">
-          <span className="text-[12px] uppercase tracking-[0.1em] font-medium">Cart</span>
-          <button onClick={closeCart} className="text-tw-gray-500 hover:text-tw-black cursor-pointer"><X size={16} /></button>
+      <div className={cn("fixed inset-0 z-50 bg-black/60 transition-opacity duration-300", isOpen ? "opacity-100" : "opacity-0 pointer-events-none")} onClick={closeCart} />
+      <aside className={cn("fixed top-0 right-0 z-50 h-dvh w-full max-w-[400px] bg-tw-dark flex flex-col transition-transform duration-300 ease-out shadow-2xl border-l border-tw-700", isOpen ? "translate-x-0" : "translate-x-full")}>
+        <div className="flex items-center justify-between px-6 py-4 border-b border-tw-700">
+          <span className="text-[12px] uppercase tracking-[0.1em] font-medium text-tw-200">Cart</span>
+          <button onClick={closeCart} className="text-tw-400 hover:text-tw-white cursor-pointer"><X size={16} /></button>
         </div>
 
         <div className="flex-1 overflow-y-auto px-6 py-4 space-y-4">
           {items.length === 0 ? (
-            <p className="text-center text-[13px] text-tw-gray-500 mt-20">Your cart is empty</p>
+            <p className="text-center text-[13px] text-tw-500 mt-20">Your cart is empty</p>
           ) : items.map((item) => (
             <div key={item.variant.id} className="flex gap-4">
-              <div className="relative w-16 h-20 bg-tw-gray-100 shrink-0">
+              <div className="relative w-16 h-20 bg-tw-800 shrink-0">
                 {item.product.images[0] ? <Image src={item.product.images[0]} alt={item.product.name} fill className="object-cover" /> : null}
               </div>
               <div className="flex-1 min-w-0">
-                <p className="text-[13px] truncate">{item.product.name}</p>
-                <p className="text-[11px] text-tw-gray-500">{item.variant.name}</p>
+                <p className="text-[13px] text-tw-100 truncate">{item.product.name}</p>
+                <p className="text-[11px] text-tw-500">{item.variant.name}</p>
                 <div className="flex items-center justify-between mt-2">
-                  <div className="flex items-center border border-tw-gray-100">
-                    <button onClick={() => updateQuantity(item.variant.id, item.quantity - 1)} className="px-2 py-1 text-tw-gray-500 hover:text-tw-black cursor-pointer"><Minus size={11} /></button>
-                    <span className="text-[12px] w-5 text-center">{item.quantity}</span>
-                    <button onClick={() => updateQuantity(item.variant.id, item.quantity + 1)} className="px-2 py-1 text-tw-gray-500 hover:text-tw-black cursor-pointer"><Plus size={11} /></button>
+                  <div className="flex items-center border border-tw-700">
+                    <button onClick={() => updateQuantity(item.variant.id, item.quantity - 1)} className="px-2 py-1 text-tw-400 hover:text-tw-white cursor-pointer"><Minus size={11} /></button>
+                    <span className="text-[12px] w-5 text-center text-tw-200">{item.quantity}</span>
+                    <button onClick={() => updateQuantity(item.variant.id, item.quantity + 1)} className="px-2 py-1 text-tw-400 hover:text-tw-white cursor-pointer"><Plus size={11} /></button>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-[13px]">{formatPrice(item.product.price * item.quantity)}</span>
-                    <button onClick={() => removeItem(item.variant.id)} className="text-tw-gray-300 hover:text-tw-red cursor-pointer"><Trash2 size={12} /></button>
+                    <span className="text-[13px] text-tw-100">{formatPrice(item.product.price * item.quantity)}</span>
+                    <button onClick={() => removeItem(item.variant.id)} className="text-tw-500 hover:text-tw-red cursor-pointer"><Trash2 size={12} /></button>
                   </div>
                 </div>
               </div>
@@ -60,8 +60,8 @@ export function CartDrawer() {
         </div>
 
         {items.length > 0 && (
-          <div className="px-6 py-4 border-t border-tw-gray-100 space-y-4">
-            <div className="flex justify-between"><span className="text-[13px] text-tw-gray-500">Subtotal</span><span className="text-[14px] font-medium">{formatPrice(subtotal)}</span></div>
+          <div className="px-6 py-4 border-t border-tw-700 space-y-4">
+            <div className="flex justify-between"><span className="text-[13px] text-tw-400">Subtotal</span><span className="text-[14px] font-medium text-tw-100">{formatPrice(subtotal)}</span></div>
             <Button onClick={handleCheckout} className="w-full" size="lg">Checkout</Button>
           </div>
         )}

@@ -8,7 +8,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variants = {
   primary: "bg-tw-wine text-white hover:bg-tw-wine-light",
-  outline: "border border-tw-wine text-tw-wine hover:bg-tw-wine hover:text-white",
+  outline: "border border-tw-700 text-tw-200 hover:bg-tw-wine hover:text-white hover:border-tw-wine",
   ghost: "text-tw-wine border-b border-tw-wine-faded hover:border-tw-wine",
 };
 
