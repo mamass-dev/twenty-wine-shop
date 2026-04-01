@@ -9,21 +9,22 @@ import Link from "next/link";
 import { ArrowLeft, Check } from "lucide-react";
 
 const demoProduct: Product = {
-  id: "1", name: "Tee Echo of Motion", slug: "tee-echo-of-motion",
-  description: "T-shirt oversize en coton bio 240g. Coupe ample, col rond bord-côtes. Impression sérigraphie \"Echo of Motion\" au dos. Fabriqué au Portugal.",
-  price: 3500, compare_at_price: 4200, category: "merch", images: [], featured: true, active: true, created_at: "",
+  id: "1", name: "Hoodie Echo of Motion", slug: "hoodie-echo-of-motion",
+  description: "Hoodie oversize en coton bio 400g. Coupe ample, capuche doublée. Impression sérigraphie \"Echo of Motion\" au dos, logo TW brodé devant. Fabriqué au Portugal.",
+  price: 6500, compare_at_price: 7500, category: "merch", images: ["/products/hoodie-echo-of-motion-back.png", "/products/hoodie-echo-of-motion-front.png"], featured: true, active: true, created_at: "",
 };
 
 const demoVariants: ProductVariant[] = [
-  { id: "v1", product_id: "1", name: "S / Noir", size: "S", color: "Noir", stock: 10, sku: "TEE-EOM-S-BLK" },
-  { id: "v2", product_id: "1", name: "M / Noir", size: "M", color: "Noir", stock: 15, sku: "TEE-EOM-M-BLK" },
-  { id: "v3", product_id: "1", name: "L / Noir", size: "L", color: "Noir", stock: 8, sku: "TEE-EOM-L-BLK" },
-  { id: "v4", product_id: "1", name: "XL / Noir", size: "XL", color: "Noir", stock: 5, sku: "TEE-EOM-XL-BLK" },
+  { id: "v1", product_id: "1", name: "S / Noir", size: "S", color: "Noir", stock: 10, sku: "HOOD-EOM-S-BLK" },
+  { id: "v2", product_id: "1", name: "M / Noir", size: "M", color: "Noir", stock: 15, sku: "HOOD-EOM-M-BLK" },
+  { id: "v3", product_id: "1", name: "L / Noir", size: "L", color: "Noir", stock: 8, sku: "HOOD-EOM-L-BLK" },
+  { id: "v4", product_id: "1", name: "XL / Noir", size: "XL", color: "Noir", stock: 5, sku: "HOOD-EOM-XL-BLK" },
 ];
 
 export default function ProductPage() {
   const { addItem } = useCart();
   const [selectedVariant, setSelectedVariant] = useState<ProductVariant>(demoVariants[1]);
+  const [selectedImage, setSelectedImage] = useState(0);
   const [added, setAdded] = useState(false);
   const product = demoProduct;
   const sizes = [...new Set(demoVariants.map((v) => v.size).filter(Boolean))];
@@ -42,9 +43,22 @@ export default function ProductPage() {
         </Link>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
-          {/* Image */}
-          <div className="relative aspect-[3/4] bg-tw-card overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1000&q=80" alt={product.name} fill className="object-cover" priority />
+          {/* Images */}
+          <div>
+            <div className="relative aspect-[3/4] bg-tw-card overflow-hidden">
+              <Image src={product.images[selectedImage]} alt={product.name} fill className="object-cover" priority />
+            </div>
+            {product.images.length > 1 && (
+              <div className="flex gap-3 mt-3">
+                {product.images.map((img, i) => (
+                  <button key={i} onClick={() => setSelectedImage(i)}
+                    className={cn("relative w-20 h-24 bg-tw-card overflow-hidden cursor-pointer border-2 transition-colors",
+                      selectedImage === i ? "border-tw-wine" : "border-transparent hover:border-tw-700")}>
+                    <Image src={img} alt={`${product.name} ${i + 1}`} fill className="object-cover" />
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Details */}

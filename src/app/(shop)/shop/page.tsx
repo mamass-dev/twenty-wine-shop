@@ -14,12 +14,12 @@ const categories = [
 ];
 
 const products: (Product & { placeholder: string })[] = [
-  { id: "1", name: "Tee Echo of Motion", slug: "tee-echo-of-motion", description: "", price: 3500, compare_at_price: null, category: "merch", images: [], featured: true, active: true, created_at: "", placeholder: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80" },
-  { id: "2", name: "Casquette TW BPM", slug: "casquette-tw-running", description: "", price: 2800, compare_at_price: null, category: "merch", images: [], featured: true, active: true, created_at: "", placeholder: "/products/casquette-twenty-wine-bpm.png" },
-  { id: "3", name: "Flask 500ml", slug: "flask-running-500ml", description: "", price: 1500, compare_at_price: null, category: "running", images: [], featured: true, active: true, created_at: "", placeholder: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80" },
-  { id: "4", name: "Hoodie Wine Club", slug: "hoodie-wine-club", description: "", price: 6500, compare_at_price: null, category: "merch", images: [], featured: true, active: true, created_at: "", placeholder: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80" },
-  { id: "5", name: "Tote Bag BPM", slug: "tote-bag-bpm", description: "", price: 1800, compare_at_price: null, category: "accessories", images: [], featured: false, active: true, created_at: "", placeholder: "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80" },
-  { id: "6", name: "Chaussettes Morning Run", slug: "chaussettes-morning-run", description: "", price: 2200, compare_at_price: null, category: "running", images: [], featured: false, active: true, created_at: "", placeholder: "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=600&q=80" },
+  { id: "1", name: "Hoodie Echo of Motion", slug: "hoodie-echo-of-motion", description: "", price: 6500, compare_at_price: null, category: "merch", images: [], featured: true, active: true, created_at: "", placeholder: "/products/hoodie-echo-of-motion-back.png" },
+  { id: "2", name: "Casquette TW BPM", slug: "casquette-tw-bpm", description: "", price: 2800, compare_at_price: null, category: "merch", images: [], featured: true, active: true, created_at: "", placeholder: "/products/casquette-twenty-wine-bpm.png" },
+  { id: "3", name: "Tee Twentywine Épingle", slug: "tee-twentywine-epingle", description: "", price: 3500, compare_at_price: null, category: "merch", images: [], featured: true, active: true, created_at: "", placeholder: "/products/tee-twentywine-epingle.png" },
+  { id: "4", name: "Short Running TW", slug: "short-running-tw", description: "", price: 4200, compare_at_price: null, category: "running", images: [], featured: true, active: true, created_at: "", placeholder: "/products/short-running-tw.png" },
+  { id: "5", name: "T-shirt ML TW", slug: "tshirt-manches-longues-tw", description: "", price: 4000, compare_at_price: null, category: "running", images: [], featured: false, active: true, created_at: "", placeholder: "/products/tshirt-manches-longues-tw.png" },
+  { id: "6", name: "Flask TW BPM", slug: "flask-tw-bpm", description: "", price: 1500, compare_at_price: null, category: "accessories", images: [], featured: false, active: true, created_at: "", placeholder: "/products/flask-tw-bpm.png" },
 ];
 
 export default function ShopPage() {
