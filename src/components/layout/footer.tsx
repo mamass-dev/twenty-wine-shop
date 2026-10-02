@@ -46,7 +46,10 @@ export function Footer() {
         </div>
 
         <div className="mt-14 pt-6 border-t border-white/10 flex items-center justify-between">
-          <p className="text-[11px] text-white/20">&copy; {new Date().getFullYear()} Twenty Wine</p>
+          <p className="text-[11px] text-white/20">
+            &copy; {new Date().getFullYear()} Twenty Wine &middot;{" "}
+            <a href="https://globecreateur.fr" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Site réalisé par Globe Créateur</a>
+          </p>
           <p className="font-serif text-[13px] italic text-white/15">Run slow, drink good.</p>
         </div>
       </div>
